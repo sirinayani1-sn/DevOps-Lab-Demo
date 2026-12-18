@@ -1,0 +1,24 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.12
+  pre_build:
+    commands:
+      - echo "=== PRE-BUILD PHASE ==="
+      - python --version
+      - ls -la
+  build:
+    commands:
+      - echo "=== BUILD & TEST PHASE ==="
+      - python test_app.py
+      - python app.py
+  post_build:
+    commands:
+      - echo "=== POST-BUILD PHASE ==="
+      - echo "Build completed on $(date)"
+
+artifacts:
+  files:
+    - app.py
