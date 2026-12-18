@@ -12,8 +12,8 @@ phases:
   build:
     commands:
       - echo "=== BUILD & TEST PHASE ==="
-      - python test_app.py
-      - python app.py
+      - python Test-App.py
+      - python App.py
   post_build:
     commands:
       - echo "=== POST-BUILD PHASE ==="
@@ -21,4 +21,4 @@ phases:
 
 artifacts:
   files:
-    - app.py
+    - App.py
